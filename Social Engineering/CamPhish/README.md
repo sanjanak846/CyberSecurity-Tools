@@ -78,13 +78,13 @@ cat README.md
 
 ### Screenshot 1 – CamPhish Setup
 
-![CamPhish setup](screenshots/camphish-1.png)
+![CamPhish Setup](../../screenshots/camphish%201.jpeg)
 
 *Figure 1: CamPhish terminal showing tunnel selection and Festival Wishing template configuration. Sensitive URL information should be redacted.*
 
 ### Screenshot 2 – Browser Permission Demonstration
 
-![Browser permission settings](screenshots/camphish-2.png)
+![CamPhish Browser](../../screenshots/camphish%202.jpeg)
 
 *Figure 2: Browser camera permission settings demonstrating how users can allow or deny camera access.*
 
