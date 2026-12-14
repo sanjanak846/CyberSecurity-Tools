@@ -85,19 +85,17 @@ Press `Ctrl + X` to exit.
 
 ### Screenshot 1 – Zphisher page in command prompt
 
-![Zphisher GitHub Repository](../../screenshots/zphisher-1.png)
-
+![Zphisher Screenshot 1](https://raw.githubusercontent.com/sanjanak846/CyberSecurity-Tools/main/screenshots/zphisher%201.jpeg)
 
 
 ### Screenshot 2 – Zphisher output screen 
 
-![Zphisher Lab Setup](../../screenshots/zphisher-2.png)
-
+![Zphisher Screenshot 2](https://raw.githubusercontent.com/sanjanak846/CyberSecurity-Tools/main/screenshots/zphisher%202.jpeg)
 
 
 ### Screenshot 3 – Zphisher Project Inspection
 
-![Zphisher Project Inspection](../../screenshots/zphisher-3.png)
+![Zphisher Screenshot 3](https://raw.githubusercontent.com/sanjanak846/CyberSecurity-Tools/main/screenshots/zphisher%203.jpeg)
 
 
 ## 4. Example Scenario
